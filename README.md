@@ -6,6 +6,8 @@ Quand une mairie ou un hôpital dépend beaucoup d'un seul fournisseur, les diff
 
 **[Voir le tableau de bord interactif sur Tableau Public](https://public.tableau.com/app/profile/wissal.bouhal/viz/Risquefournisseurs-acheteurspublicsdOccitanie/Tableaudebord)**
 
+**[Essayer l'application Streamlit](https://risque-fournisseurs-occitanie.streamlit.app)**
+
 ![Tableau de bord](tableau_de_bord.png)
 
 ## Résultats principaux
