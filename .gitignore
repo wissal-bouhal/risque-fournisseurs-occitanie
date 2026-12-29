@@ -1,0 +1,14 @@
+# Données trop lourdes
+data/
+
+# Fichiers Tableau
+*.twbx
+*.twbr
+*.hyper
+
+# Fichiers temporaires et réglages
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+~$*

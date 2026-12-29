@@ -1,0 +1,8 @@
+streamlit
+pandas
+openpyxl
+altair
+duckdb
+matplotlib
+jinja2
+ipykernel
